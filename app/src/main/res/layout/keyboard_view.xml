@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.inputmethodservice.KeyboardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/keyboardView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:keyBackground="@android:drawable/btn_default"
+    android:keyTextColor="@android:color/black"
+    android:background="#E5E7EB"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp"
+    android:verticalCorrection="0dp"
+    android:labelTextSize="20sp"
+    android:keyTextSize="22sp" />
